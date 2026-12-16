@@ -1,0 +1,5 @@
+# Static site lives under website/. Domain and hosting remain on the
+# existing friendly-pavlova-436cea / vergentv1.com Netlify project.
+[build]
+  publish = "website"
+  command = "true"
