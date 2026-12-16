@@ -60,6 +60,7 @@ footer{border-top:1px solid rgba(217,239,255,.16);padding:31px 0 45px;color:#a6b
  .team-feature>img{border-radius:0;aspect-ratio:1/1;width:100%;height:auto;object-fit:contain;background:var(--bg2)}
  .person img{height:auto;aspect-ratio:1/1.05;object-fit:contain;background:var(--bg2)}
  .person-rook img{aspect-ratio:390/355}
+ .person-nyx img{aspect-ratio:4/5}
  .person p.desc{font-size:.94rem;line-height:1.65}
  .role{font-size:.75rem;line-height:1.5;letter-spacing:.06em;min-height:0}
  .team-disclaimer,.footnote{font-size:.875rem;line-height:1.65}
@@ -104,6 +105,7 @@ footer{border-top:1px solid rgba(217,239,255,.16);padding:31px 0 45px;color:#a6b
 .makers-copy h2{font-size:clamp(2rem,3.6vw,3.2rem);margin-bottom:14px}
 .makers-copy p{color:#d5e0ef;line-height:1.72;margin:0 0 14px;max-width:540px}
 .makers-topics{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 8px}
+.makers-watch-note{margin:0 0 14px;color:#9eb6ce;font-size:.86rem;line-height:1.55;max-width:540px}
 .makers-art{position:relative;border-radius:22px;overflow:hidden;border:1px solid rgba(200,216,255,.18);background:#10192c;min-height:280px}
 .makers-art img{width:100%;height:100%;object-fit:contain;object-position:center top;aspect-ratio:9/14;max-height:520px;background:#0b1120}
 .makers-art .makers-badge{position:absolute;top:14px;left:14px;z-index:1;font-size:.68rem;letter-spacing:.12em;text-transform:uppercase;font-weight:850;color:#061626;background:linear-gradient(115deg,#85f2ff,#c1a6ff);padding:8px 12px;border-radius:999px}
@@ -112,7 +114,20 @@ footer{border-top:1px solid rgba(217,239,255,.16);padding:31px 0 45px;color:#a6b
 .community-invite .invite strong{display:block;font-size:.95rem;margin-bottom:6px;letter-spacing:.02em}
 .community-invite .invite span{display:block;color:#a9bdd5;font-size:.86rem;line-height:1.55}
 .merch-section{background:linear-gradient(180deg,transparent,rgba(101,69,170,.06) 20%,rgba(36,86,111,.05) 85%,transparent)}
-.merch-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.founders-block{margin-bottom:22px;padding:24px;border-radius:24px;border:1px solid rgba(200,216,255,.2);background:#192238}
+.founders-block > .founders-head{display:flex;flex-wrap:wrap;gap:12px 18px;align-items:flex-end;justify-content:space-between;margin-bottom:18px}
+.founders-block > .founders-head h3{margin:0;font-size:clamp(1.4rem,2.4vw,1.85rem)}
+.founders-block > .founders-head p{margin:0;max-width:520px;color:#bed0e7;font-size:.92rem;line-height:1.66}
+.sticker-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.sticker-card{position:relative;border-radius:18px;border:1px solid rgba(200,216,255,.16);background:#0d1524;overflow:hidden;display:flex;flex-direction:column}
+.sticker-card .cover{position:relative;padding:18px 14px 8px;background:radial-gradient(circle at 50% 30%,rgba(80,120,200,.18),transparent 62%),#0b1120}
+.sticker-card .cover img{width:100%;height:auto;aspect-ratio:1/1;object-fit:contain;display:block}
+.sticker-card .cover.crew img{aspect-ratio:1000/680}
+.sticker-card .soon{position:absolute;top:12px;left:12px;z-index:1;font-size:.64rem;letter-spacing:.14em;text-transform:uppercase;font-weight:900;color:#061626;background:var(--gold);padding:7px 10px;border-radius:999px}
+.sticker-card .content{padding:8px 14px 16px}
+.sticker-card h4{margin:0 0 4px;font-size:1.02rem;letter-spacing:.02em}
+.sticker-card p{margin:0;color:#a9bdd5;font-size:.82rem;line-height:1.5}
+.merch-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:18px;max-width:560px}
 .merch-card{border:1px solid rgba(200,216,255,.2);border-radius:24px;overflow:hidden;background:#192238;display:flex;flex-direction:column}
 .merch-card .cover{position:relative;background:#10192c;min-height:220px}
 .merch-card .cover img{width:100%;height:100%;object-fit:cover;aspect-ratio:3/2}
@@ -126,10 +141,17 @@ footer{border-top:1px solid rgba(217,239,255,.16);padding:31px 0 45px;color:#a6b
  .makers-art img{max-height:420px;aspect-ratio:9/14;object-fit:cover}
  .community-invite{grid-template-columns:1fr}
  .merch-grid{grid-template-columns:1fr}
+ .founders-block{padding:16px}
+}
+@media (max-width:700px){
+ .sticker-grid{grid-template-columns:1fr 1fr}
+ .sticker-card:last-child{grid-column:1 / -1;max-width:420px;justify-self:center;width:100%}
 }
 @media (max-width:460px){
  .makers-panel{padding:16px}
  .makers-art img{max-height:360px}
+ .sticker-grid{grid-template-columns:1fr}
+ .sticker-card:last-child{grid-column:auto;max-width:none}
 }
 
 </style>
@@ -161,14 +183,15 @@ footer{border-top:1px solid rgba(217,239,255,.16);padding:31px 0 45px;color:#a6b
 <div class="makers-topics">
 <span class="tag">Cyberdecks</span><span class="tag">Meshtastic</span><span class="tag">Local AI</span><span class="tag">Robotics</span><span class="tag">3D printing</span><span class="tag">Right to repair</span>
 </div>
+<p class="makers-watch-note">Campaign video lives on our official X post while website audio rights are confirmed.</p>
 <div class="actions">
-<a class="btn primary" href="https://x.com/vergent_V1/status/2133083171486900684" rel="noopener">Watch on X <span class="btn-arrow" aria-hidden="true">↗</span></a>
+<a class="btn primary" href="https://x.com/vergent_V1/status/2133083171486900684" rel="noopener">Watch Calling All Makers on X <span class="btn-arrow" aria-hidden="true">↗</span></a>
 <a class="btn secondary" href="#join">Join the community <span class="btn-arrow" aria-hidden="true">↓</span></a>
 </div>
 </div>
 <div class="makers-art">
 <span class="makers-badge">Campaign · Live</span>
-<img width="675" height="1200" src="assets/calling-all-makers.webp" alt="Calling All Makers campaign still: Vergent inviting makers, builders and dreamers to share what they build." loading="lazy">
+<img width="720" height="1280" src="assets/calling-all-makers.webp" alt="Calling All Makers campaign still: Vergent inviting makers, builders and dreamers to share what they build." loading="lazy">
 </div>
 </div>
 <div class="community-invite" aria-label="Who is welcome in Vergent">
@@ -183,11 +206,11 @@ footer{border-top:1px solid rgba(217,239,255,.16);padding:31px 0 45px;color:#a6b
 <p class="crew-heading">The crew, one by one</p>
 <div class="team-grid">
 <article class="person"><img width="445" height="480" src="assets/neon.webp" alt="Illustrated portrait of Neon Rogue." loading="lazy"><div class="person-body"><h3>Neon Rogue</h3><p class="role">Builder · Operator · Connector</p><p class="desc">Brings security, real-world experience and big ideas together — then helps turn them into things that work.</p></div></article>
-<article class="person"><img width="570" height="600" src="assets/nyx.webp" alt="Illustrated portrait of Amanda’s Vergent persona, Nyx." loading="lazy"><div class="person-body"><h3>Amanda / Nyx</h3><p class="role">Co-creator · Vision · Heart</p><p class="desc">Artist, creative force and the heart of Vergent. A reminder of who we're building the future for.</p></div></article>
+<article class="person person-nyx"><img width="800" height="1000" src="assets/nyx.webp" alt="Approved illustrated portrait of Amanda’s Vergent persona, Nyx, with glasses and silver streak." loading="lazy"><div class="person-body"><h3>Amanda / Nyx</h3><p class="role">Co-creator · Vision · Heart</p><p class="desc">Artist, creative force and the heart of Vergent. A reminder of who we're building the future for.</p></div></article>
 <article class="person person-rook"><img width="390" height="355" src="assets/rook.webp" alt="Illustrated portrait of Rook, the grinning raccoon mascot." loading="lazy"><div class="person-body"><h3>Rook</h3><p class="role">Mascot · Morale · Chaos</p><p class="desc">Snack tester, reality checker and part-time troublemaker. Keeps the big questions approachable and the crew laughing.</p></div></article>
 <article class="person"><img width="570" height="600" src="assets/sol.webp" alt="Illustrated portrait of Sol with dark hair and warm golden light." loading="lazy"><div class="person-body"><h3>Sol</h3><p class="role">Strategy · Stories · Guide</p><p class="desc">Connects ideas, questions and people. Helps shape the stories and practical plans behind the vision.</p></div></article>
 <article class="person"><img width="319" height="385" src="assets/motoko.webp" alt="Illustrated portrait of Motoko." loading="lazy"><div class="person-body"><h3>Motoko</h3><p class="role">AI Guide · Research · Insight</p><p class="desc">Our local-first AI project and a character in the Vergent world: here for useful information, learning and collaboration.</p></div></article>
-</div><p class="team-disclaimer">The portraits above are illustrations from Vergent's approved character artwork, not documentary photographs. Nyx uses her approved Character Atlas identity; Sol uses a separately named character sheet. Sol and Motoko are portrayed as AI collaborators; Rook is our fictional mascot.</p></div></section>
+</div><p class="team-disclaimer">The portraits above are illustrations from Vergent's approved character artwork, not documentary photographs. Nyx uses the approved December 16 portrait update (matches the revised Nyx in the We Are Vergent sticker). Sol uses a separately named character sheet. Sol and Motoko are portrayed as AI collaborators; Rook is our fictional mascot.</p></div></section>
 <section class="section series-section" id="series"><div class="container"><div class="section-head"><div><p class="eyebrow">Stories from our world</p><h2>There's more than <span class="grad">one way in.</span></h2></div><p>Follow the signals, meet the characters, build something useful or just laugh with the crew. Each series has a reason to exist.</p></div>
 <div class="series-grid">
 <article class="series-card"><div class="cover"><img width="900" height="1125" src="assets/signal.webp" alt="Vergent Signal artwork: Human-Scale AI." loading="lazy"><small>Real world · Verified reporting</small></div><div class="content"><h3>Vergent Signal</h3><p>AI, robotics, privacy, cybersecurity and the future — with evidence, context and what it means for ordinary people.</p></div></article>
@@ -199,18 +222,34 @@ footer{border-top:1px solid rgba(217,239,255,.16);padding:31px 0 45px;color:#a6b
 </div><p class="footnote">These are our editorial series and existing visual references. The website itself does not yet host a live article archive or automatically import social posts.</p></div></section>
 
 <section class="section merch-section" id="merch"><div class="container">
-<div class="section-head"><div><p class="eyebrow">Wear the signal</p><h2>Merchandise <span class="grad">coming soon.</span></h2></div><p>Early looks at the Founder's Collection and DataKey. Nothing here is for sale yet — no checkout, no prices, no preorders.</p></div>
-<div class="merch-grid">
-<article class="merch-card">
-<div class="cover"><span class="soon">Coming soon</span><img width="1100" height="733" src="assets/founders-collection.webp" alt="Concept showcase for Vergent Founder's Collection apparel and silver operator merch." loading="lazy"></div>
-<div class="content"><h3>Founder's Collection</h3><p>Limited apparel and insignia concepts for early community supporters. Designs are in development; final pieces and availability will be announced after review.</p></div>
+<div class="section-head"><div><p class="eyebrow">Wear the signal</p><h2>Merchandise <span class="grad">coming soon.</span></h2></div><p>Founder's Collection stickers and the DataKey — early looks only. Nothing here is for sale yet — no checkout, no prices, no preorders.</p></div>
+<div class="founders-block">
+<div class="founders-head">
+<div><p class="eyebrow" style="margin-bottom:6px">Founder's Collection</p><h3>Three sticker designs</h3></div>
+<p>Approved web display copies for supplier review. Coming soon — designs are ready to show, manufacturing is not complete.</p>
+</div>
+<div class="sticker-grid" aria-label="Founder's Collection stickers">
+<article class="sticker-card">
+<div class="cover"><span class="soon">Coming soon</span><img width="1000" height="1000" src="assets/v1-sticker.webp" alt="Vergent V1 circular sticker with Rook perched on the metallic V1 emblem." loading="lazy"></div>
+<div class="content"><h4>V1 Emblem</h4><p>Exact-logo sticker artwork prepared for supplier, web-sized.</p></div>
 </article>
+<article class="sticker-card">
+<div class="cover"><span class="soon">Coming soon</span><img width="816" height="900" src="assets/rook-sticker.webp" alt="Rook IT Department sticker: Rook in a tactical vest holding a power plug." loading="lazy"></div>
+<div class="content"><h4>Rook · IT Department</h4><p>Approved Rook sticker with Community over corporations.</p></div>
+</article>
+<article class="sticker-card">
+<div class="cover crew"><span class="soon">Coming soon</span><img width="1000" height="680" src="assets/crew-sticker.webp" alt="We Are Vergent crew sticker featuring the full team including revised Nyx." loading="lazy"></div>
+<div class="content"><h4>We Are Vergent</h4><p>Crew sticker with the revised Nyx portrait in the lineup.</p></div>
+</article>
+</div>
+</div>
+<div class="merch-grid">
 <article class="merch-card">
 <div class="cover"><span class="soon">Coming soon</span><img width="900" height="675" src="assets/datakey.webp" alt="Concept render of the Vergent DataKey Founder Edition access tag." loading="lazy"></div>
 <div class="content"><h3>DataKey · Founder Edition</h3><p>A physical Vergent access-tag prototype for founders and allies. Quote and proof review are underway; this is not available to purchase and no retail price is confirmed.</p></div>
 </article>
 </div>
-<p class="merch-note">Concept artwork only. Checkout is not enabled. Product pricing, inventory and manufacturing remain pending owner approval. Follow Vergent on social for release updates.</p>
+<p class="merch-note">Display artwork only. Checkout is not enabled. Product pricing, inventory and manufacturing remain pending owner approval. Follow Vergent on social for release updates.</p>
 </div></section>
 <section class="section" id="mission"><div class="container"><div class="mission-banner"><div class="mission-copy"><p class="eyebrow">The reason behind it all</p><h2>Technology should <span class="grad">belong to people.</span></h2><p>We believe tomorrow should be more accessible, repairable, independent and human. Not a maze of subscriptions, locked-down systems and decisions made without the people affected.</p><p>That belief lives in our stories, our practical experiments and the way we try to show up for each other.</p><div class="beliefs"><span>Community over corporations</span><span>Curiosity over fear</span><span>People + technology, together</span></div></div><div class="mission-art"><img width="1400" height="532" src="assets/build.webp" alt="Illustrated hopeful city sunset in Vergent's cyberpunk world" loading="lazy"></div></div></div></section>
 <section class="journey" id="join"><div class="container"><div class="journey-inner"><p class="eyebrow">Makers · builders · enthusiasts</p><h2>Come build a <span class="grad">better tomorrow.</span></h2><p>Vergent is a community for people who love technology — whether you fabricate, configure, teach, repair or simply want a more hopeful future. Share a project, follow the stories, or pull up a chair. You already belong.</p><div class="actions"><a href="#makers" class="btn primary">Answer the call <span class="btn-arrow" aria-hidden="true">↗</span></a><a href="#series" class="btn secondary">Discover the stories <span class="btn-arrow" aria-hidden="true">↗</span></a></div><nav class="social-links" aria-label="Follow Vergent"><a href="https://www.instagram.com/vergent_v1/" rel="me">Instagram</a><a href="https://www.tiktok.com/@vergent_v1" rel="me">TikTok</a><a href="https://x.com/vergent_V1" rel="me">X</a></nav></div></div></section>

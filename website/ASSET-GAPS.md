@@ -1,19 +1,21 @@
-# Missing / requested assets for Neon & Sol
+# Asset status for Neon & Sol
 
-Reviewed against live vergentv1.com, Drive artwork libraries, and the Dec 16 Calling All Makers X post.
+Updated 16 December 2026 against `Vergent_Website_Approved_Assets.zip`.
 
-## Needed from Neon or Sol
+## Applied from approved pack
 
-1. **Founder's Collection product shots** — Drive folder `Apparel & Wearables` is empty. Current preview uses the existing Silver Operator merch concept board. Please supply approved final or near-final apparel/insignia stills labeled for web use if different from that concept.
-2. **Dedicated Calling All Makers still (optional)** — Homepage uses the public X campaign video poster. A landscape web crop or still with clearer logo legibility would help desktop layouts.
-3. **Nyx portrait confirmation** — Live `nyx.webp` matches the approved Character Atlas identity (blonde/dark undercut, triangle pendant, Rook). Newer full-scene art `Nyx - Neon Sunset Vanguard.png` exists; if that should replace the crew portrait, please provide an approved head-and-shoulders crop (or approve cropping from Vanguard).
-4. **Confirmed merch names / blurbs** — Confirm “Founder's Collection” is the public label for Silver Operator / early apparel concepts, and whether DataKey should stay “Founder Edition” on the site.
-5. **Any price or availability claims** — Intentionally omitted. Do not publish until quote/proof approval for DataKey and apparel is complete.
+1. **Founder's Collection stickers** — `v1-sticker.webp`, `rook-sticker.webp`, `crew-sticker.webp` featured as Coming Soon.
+2. **Nyx portrait** — `nyx-updated.webp` installed as `assets/nyx.webp`. Matches the revised Nyx (glasses, silver streak) in the We Are Vergent crew sticker.
+3. **Calling All Makers still** — refreshed from an approved campaign video frame. **Video is not embedded** (AAC audio present; pack README states website audio/music rights are not independently confirmed). Site links to the official X post: https://x.com/vergent_V1/status/2133083171486900684
+4. **DataKey** — existing concept retained.
 
-## Already used (approved / existing)
+## Still needed / pending confirmation
 
-- Live site crew portraits, team poster, series art, hero sunset, Rook peek
-- Calling All Makers campaign poster from X status `2133083171486900684`
-- DataKey concept render (`vergent_datakey_v1_cyberpunk_access_tag.png`)
-- Silver Operator merch showcase (Founder's Collection stand-in)
-- Nyx Character Atlas for identity verification
+1. **Campaign video audio rights** — confirm clearing for website embed (or keep linking the X post).
+2. **Any additional Founder's Collection SKUs** beyond the three stickers, if apparel/insignia should also appear later.
+3. **Confirmed retail names / blurbs** if sticker titles should differ from V1 Emblem / Rook IT Department / We Are Vergent.
+4. **Prices / availability** — intentionally omitted until owner approval.
+
+## Not authorized
+
+No checkout, prices, preorders, generated replacement logos/characters, or production deployment without approval.
